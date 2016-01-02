@@ -19,7 +19,7 @@ Beta version 001
 
 After login a prompt mode appears, there are some commands to operate it:
 
-help      => show help
+help      => show help <br>
 cwd       => access ftp directory
 local del => delete local files in a directory
 localdir  => access local directory
