@@ -13,7 +13,7 @@ Beta version 001
 -u => user to connect<br>
 -p => password to connect<br>
 -s => FTP server<br>
--r => port optional default 2<br>
+-r => port optional default 21<br>
 
 =============================
 
