@@ -9,11 +9,11 @@ Beta version 001
 
 
 =============================
--h => show help
--u => user to connect
--p => password to connect
--s => FTP server
--r => port optional default 2
+-h => show help<br>
+-u => user to connect<br>
+-p => password to connect<br>
+-s => FTP server<br>
+-r => port optional default 2<br>
 
 =============================
 
